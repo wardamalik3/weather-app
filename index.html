@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <nav class="sidebar">
+        <h2>Sidebar</h2>
+        <ul>
+          <li><a href="index.html">Weather Info</a></li>
+          <li><a href="table.html">Table</a></li>
+        </ul>
+      </nav>
+
+      <main class="maincont">
+        <header class="header">
+          <h1>Weather App</h1>
+          <div class="profile">User Profile</div>
+        </header>
+
+        <div class="searchbar">
+          <input
+            type="text"
+            id="searchcity"
+            placeholder="Search for Country"
+            aria-label="Search for a country"
+          />
+          <button type="button" onclick="getinput()">
+            <i class="fas fa-search" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <section class="current">
+          <div class="heading">
+            <h4>Current Weather</h4>
+            <div class="togglebtn">
+              <input type="checkbox" id="checkbox1" />
+              <label for="checkbox1" class="togglelabel">
+                <span class="toggleball">C</span>
+              </label>
+            </div>
+          </div>
+          <div class="div1">
+            <div class="countryname"></div>
+            <div class="pic">
+              <img id="icon" src="" alt="Weather Icon" />
+              <div class="text"></div>
+            </div>
+            <div class="temp"></div>
+          </div>
+
+          <div class="div2">
+            <div id="feellike"></div>
+            <ul id="dataaboutcurr">
+              <li id="wind">
+                <i class="fa fa-cloud" aria-hidden="true"></i> Wind
+              </li>
+              <li id="humidity">
+                <i class="fa fa-tint" aria-hidden="true"></i> Humidity
+              </li>
+              <li id="pressure"><i class="fas fa-gauge"></i> Pressure</li>
+            </ul>
+          </div>
+        </section>
+
+        <div class="charts">
+          <div class="internaltable"><canvas id="barChart"></canvas></div>
+          <div class="internaltable"><canvas id="pieChart"></canvas></div>
+          <div class="internaltable"><canvas id="lineChart"></canvas></div>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
